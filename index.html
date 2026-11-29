@@ -382,12 +382,14 @@ Veja um pouco da nossa produção!
 </section>
 </main>
 
-<footer style="background: var(--marrom); color: var(--creme); padding: 40px 24px 104px; text-align: center">
+<footer style="background: var(--marrom); color: var(--creme); padding: 40px 24px 152px; text-align: center">
 <p style="margin: 0; font-family: 'Josefin Sans', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: .08em; text-transform: uppercase">Calma, Beth!</p>
 <p style="margin: 6px 0 0; color: var(--areia)">Rua Grão Mogol, 1255 · Sion · BH · <a href="https://www.instagram.com/calmabethcafeteria/" target="_blank" rel="noopener" style="color: var(--areia)">@calmabethcafeteria</a></p>
 </footer>
 
-<a href="https://wa.me/5531983870650?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank" rel="noopener" class="botao" aria-label="Falar no WhatsApp" style="position: fixed; right: 20px; bottom: 20px; z-index: 10; min-height: 56px; padding: 0 22px; background: var(--marrom); color: var(--creme); border: 3px solid var(--amarelo); box-shadow: 0 10px 24px rgba(74,48,32,.3)">
+<!-- Botão flutuante do WhatsApp. Fica a 76px do fundo para não ficar
+     embaixo do selo "Powered by Netlify" (plano gratuito), que ocupa 64px no canto. -->
+<a href="https://wa.me/5531983870650?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank" rel="noopener" class="botao" aria-label="Falar no WhatsApp" style="position: fixed; right: 20px; bottom: 76px; z-index: 10; min-height: 56px; padding: 0 22px; background: var(--marrom); color: var(--creme); border: 3px solid var(--amarelo); box-shadow: 0 10px 24px rgba(74,48,32,.3)">
 <svg class="balanca" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
 <span>WhatsApp</span>
 </a>
@@ -498,7 +500,7 @@ const WHATSAPP = "5531983870650";
 const GALERIA = [
   { foto: "fotos/galeria-1.jpg", legenda: "O prato do dia, escrito à mão" },
   { foto: "fotos/galeria-2.jpg", legenda: "Bombons feitos à mão" },
-  { foto: "fotos/galeria-3.jpg", legenda: "Recheando as empadas" },
+  { foto: "fotos/galeria-3.jpg", legenda: "Ingredientes naturais" },
   { foto: "fotos/galeria-4.jpg", legenda: "Massa aberta na mão, uma por uma" },
   { foto: "fotos/galeria-5.jpg", legenda: "Empada servida no capricho" },
   { foto: "fotos/galeria-6.jpg", legenda: "Frango com azeitona a caminho do forno" }
