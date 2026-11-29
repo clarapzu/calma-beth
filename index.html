@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calma, Beth! Cafeteria · Sion, BH</title>
+<meta name="description" content="Calma, Beth! Cafeteria no Sion, Belo Horizonte. Almoço executivo, empadas, bombons e café. Rua Grão Mogol, 1255.">
+<meta name="theme-color" content="#E3B345">
+
+<!-- Ícone que aparece na aba do navegador (arquivo favicon.svg, na mesma pasta) -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<!-- =====================================================================
+     ENDEREÇO DO SITE
+     Se o nome do site no Netlify NÃO for calmabeth.netlify.app,
+     troque "https://calmabeth.netlify.app" pelo endereço certo nas
+     5 linhas abaixo que o usam (use Cmd+F para achar todas).
+     ===================================================================== -->
+<link rel="canonical" href="https://calmabeth.netlify.app/">
+
+<!-- Prévia do link quando alguém compartilha no WhatsApp, Facebook etc. -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Calma, Beth! Cafeteria">
+<meta property="og:title" content="Calma, Beth! Cafeteria · Sion, BH">
+<meta property="og:description" content="Almoço executivo, empadas, bombons e café coado. Rua Grão Mogol, 1255 – Sion, Belo Horizonte.">
+<meta property="og:url" content="https://calmabeth.netlify.app/">
+<meta property="og:image" content="https://calmabeth.netlify.app/fotos/empada-frango-azeitona.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Empada de frango com azeitona num pires branco">
+
+<!-- Dados para o Google (endereço, telefone e horários da cafeteria) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Calma, Beth! Cafeteria",
+  "url": "https://calmabeth.netlify.app/",
+  "image": "https://calmabeth.netlify.app/fotos/empada-frango-azeitona.jpg",
+  "telephone": "+55 31 98387-0650",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Grão Mogol, 1255 – Sion",
+    "addressLocality": "Belo Horizonte",
+    "addressRegion": "MG",
+    "addressCountry": "BR"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "18:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "14:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/calmabethcafeteria/"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Nunito:wght@400;600;700;800&family=Caveat:wght@500;700&family=Josefin+Sans:wght@300;600;700&family=Patrick+Hand&display=swap">
+<style>
+:root{--amarelo:#E3B345;--creme:#FBF5E6;--papel:#FFFDF6;--marrom:#4A3020;--marrom-claro:#8B5E3C;--areia:#F3E3B5;--texto-suave:#6B4A33}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--marrom);font-family:'Nunito',system-ui,sans-serif;font-size:18px;line-height:1.6}
+a{color:var(--marrom)}a:hover{color:var(--marrom-claro)}
+img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto}
+.rotulo{margin:0 0 8px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:14px}
+.titulo{margin:0;font-family:'Fraunces',serif;font-weight:800;font-size:clamp(38px,6vw,64px);line-height:1.05}
+.traco{margin-top:14px;width:160px;height:8px;background:var(--amarelo);border-radius:4px;transform-origin:left center}
+.subtitulo{margin:0 0 20px;font-family:'Fraunces',serif;font-size:32px}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.card{background:var(--papel);border:2px solid #E9D9B0;border-radius:14px;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 14px 28px rgba(74,48,32,.14)}
+.foto{position:relative;height:180px;background:var(--areia);display:flex;align-items:center;justify-content:center}
+.selo-foto{position:absolute;top:12px;right:12px;background:var(--papel);padding:4px 10px;border-radius:999px;font-size:13px;font-weight:800}
+.card-corpo{padding:18px 22px 22px}
+.card-topo{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.card h4{margin:0;font-family:'Fraunces',serif;font-size:22px;line-height:1.2}
+.preco{margin:0;font-weight:800;white-space:nowrap}
+.card p.desc{margin:8px 0 0;color:var(--texto-suave)}
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border-radius:999px;font-weight:800;text-decoration:none;transition:transform .2s ease}
+.botao:hover{transform:translateY(-2px)}
+.lista-precos{list-style:none;margin:0;padding:0}
+.lista-precos li{display:flex;align-items:baseline;gap:8px;padding:8px 0}
+.lista-precos li span.pontos{flex:1;border-bottom:2px dotted #C9B27A;transform:translateY(-5px)}
+.lista-precos li strong{white-space:nowrap}
+.info{background:var(--creme);border-radius:14px;padding:24px}
+.info h3{margin:0 0 6px;font-family:'Fraunces',serif;font-size:22px}
+.info p{margin:0}
+.info a.link{display:inline-block;margin-top:8px;padding:10px 0;font-weight:800}
+.letra{display:inline-block;animation:pula .7s cubic-bezier(.2,.9,.25,1.2) both;animation-delay:calc(var(--i) * 70ms + 150ms)}
+@keyframes pula{0%{opacity:0;transform:translateY(60%) rotate(-8deg)}100%{opacity:1;transform:none}}
+.surge{animation:surge .8s ease-out both;animation-delay:var(--d,0ms)}
+@keyframes surge{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.seta{animation:seta 1.6s ease-in-out infinite}
+@keyframes seta{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+.vapor{animation:vapor 3s ease-in-out infinite;transform-origin:center bottom}
+.vapor2{animation-delay:.8s}.vapor3{animation-delay:1.6s}
+@keyframes vapor{0%{opacity:0;transform:translateY(8px) scaleY(.8)}40%{opacity:.85}100%{opacity:0;transform:translateY(-14px) scaleY(1.1)}}
+.balanca{animation:balanca 5s ease-in-out infinite}
+@keyframes balanca{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-7deg)}93%{transform:rotate(6deg)}96%{transform:rotate(-3deg)}}
+.selo{display:inline-block;font-family:'Caveat',cursive;font-weight:700;font-size:32px;line-height:1;color:var(--marrom);background:var(--amarelo);padding:4px 16px 8px;border:2px solid var(--marrom);border-radius:999px;box-shadow:3px 3px 0 var(--marrom);transform:rotate(-3deg)}
+.marca:hover .selo{animation:chacoalha .5s ease-in-out}
+@keyframes chacoalha{0%,100%{transform:rotate(-3deg)}25%{transform:rotate(4deg) scale(1.06)}50%{transform:rotate(-6deg)}75%{transform:rotate(2deg)}}
+@supports (animation-timeline: view()){
+.revela{animation:revela linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+.traco{animation:sublinha linear both;animation-timeline:view();animation-range:entry 10% entry 70%}
+.grade>.revela:nth-child(2){animation-range:entry 8% entry 63%}
+.grade>.revela:nth-child(3){animation-range:entry 16% entry 71%}
+}
+@keyframes revela{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes sublinha{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.galeria{width:min(920px,calc(100vw - 32px));max-height:calc(100vh - 32px);padding:0;border:0;border-radius:18px;background:var(--creme);color:var(--marrom);box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.galeria::backdrop{background:rgba(31,26,20,.75)}
+.galeria-topo{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 16px 12px 24px}
+.galeria-topo h2{margin:0;font-family:'Fraunces',serif;font-size:24px;line-height:1.2}
+.trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;margin:0;padding:0;list-style:none;scrollbar-width:none}
+.trilho::-webkit-scrollbar{display:none}
+.trilho li{flex:0 0 100%;scroll-snap-align:center;padding:0 24px}
+.trilho figure{margin:0}
+.trilho img,.trilho .vazio{display:block;width:100%;height:min(60vh,520px);object-fit:contain;border-radius:12px;background:var(--areia)}
+.trilho .vazio{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;color:var(--marrom-claro);font-weight:800}
+.trilho figcaption{margin-top:10px;font-family:'Caveat',cursive;font-size:26px;text-align:center}
+.galeria-base{display:flex;align-items:center;justify-content:center;gap:20px;padding:8px 16px 20px}
+.redondo{width:48px;height:48px;border-radius:50%;border:2px solid var(--marrom);background:var(--papel);color:var(--marrom);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
+.redondo:hover{background:var(--amarelo)}
+@media (max-width:560px){.selo{font-size:26px}nav a{padding:10px 10px !important}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div aria-hidden="true" style="height: 40px; background: var(--amarelo)"></div>
+
+<header class="wrap" style="padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<a href="#inicio" class="marca" aria-label="Calma, Beth! – voltar ao início" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none">
+<svg width="40" height="44" viewBox="0 0 40 44" fill="none" stroke="#4A3020" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="vapor" d="M14 12c-3-3 3-5 0-9"/><path class="vapor vapor2" d="M21 12c-3-3 3-5 0-9"/><path d="M6 18h24v10a10 10 0 0 1-10 10h-4A10 10 0 0 1 6 28z" fill="#E3B345"/><path d="M30 21h3a4 4 0 0 1 0 8h-3"/><path d="M3 42h30"/></svg>
+<span class="selo">Calma, Beth!</span>
+</a>
+<nav aria-label="Seções" style="display: flex; flex-wrap: wrap; gap: 4px">
+<a href="#almoco" style="padding: 10px 14px; font-weight: 700; text-decoration: none">Almoço</a>
+<a href="#cardapio" style="padding: 10px 14px; font-weight: 700; text-decoration: none">Cardápio</a>
+<a href="#bebidas" style="padding: 10px 14px; font-weight: 700; text-decoration: none">Bebidas</a>
+<a href="#contato" style="padding: 10px 14px; font-weight: 700; text-decoration: none">Onde fica</a>
+<a href="#beth" style="padding: 10px 14px; font-weight: 700; text-decoration: none">A Beth</a>
+</nav>
+</header>
+
+<main>
+<!-- ============ INÍCIO ============ -->
+<section id="inicio" class="wrap" style="padding: 48px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 999 1 460px; min-width: 0">
+<p class="surge rotulo" style="margin-bottom: 16px; color: var(--marrom-claro); --d: 0ms">Cafeteria no Sion · Belo Horizonte</p>
+<h1 aria-label="Calma, Beth!" style="margin: 0; font-family: 'Josefin Sans', sans-serif; color: #1F1A14; font-size: clamp(56px, 9.5vw, 116px); line-height: 1">
+<span aria-hidden="true" style="display: flex; align-items: baseline; white-space: nowrap; line-height: 1"><span class="letra" style="--i: 0; font-weight: 300; font-size: 1.35em; line-height: .8">C</span><span class="letra" style="--i: 1; font-weight: 700; font-size: .5em; margin-left: -.1em">A</span><span class="letra" style="--i: 2; width: .72em; height: .74em; margin-left: .12em; border-left: .06em solid currentColor; border-bottom: .06em solid currentColor"></span><span class="letra" style="--i: 3; font-weight: 700; font-size: .8em; margin-left: .12em">M</span><span class="letra" style="--i: 4; font-weight: 700; font-size: .8em">A</span><span class="letra" style="--i: 5; font-weight: 700; font-size: .8em">.</span></span>
+<span aria-hidden="true" style="display: block; white-space: nowrap; margin-top: .15em; font-weight: 700; font-size: .78em; letter-spacing: .42em"><span class="letra" style="--i: 7">B</span><span class="letra" style="--i: 8">E</span><span class="letra" style="--i: 9">T</span><span class="letra" style="--i: 10">H</span><span class="letra" style="--i: 11">!</span></span>
+</h1>
+<p class="surge" style="margin: 24px 0 0; font-size: 22px; max-width: 30ch; --d: 900ms">Almoço executivo, empada quentinha, bombom e café coado. Tudo no capricho, sem pressa.</p>
+
+<figure class="surge" style="margin: 40px 0 0; max-width: 460px; background: var(--papel); padding: 28px 28px 22px; border-radius: 6px; box-shadow: 0 10px 24px rgba(74,48,32,.12); transform: rotate(-1.5deg); position: relative; --d: 1200ms">
+<div aria-hidden="true" style="position: absolute; top: -12px; left: 50%; width: 110px; height: 26px; margin-left: -55px; background: rgba(227,179,69,.8); transform: rotate(2deg)"></div>
+<blockquote style="margin: 0; font-family: 'Caveat', cursive; font-size: 30px; line-height: 1.25">“Aqui é comida de mãe: tempero de casa, feita com carinho e sem pressa. Senta, toma um café, que o almoço tá quase pronto.”</blockquote>
+<figcaption style="margin-top: 10px; font-family: 'Caveat', cursive; font-size: 28px; font-weight: 700; text-align: right">— Beth</figcaption>
+</figure>
+
+<a href="#almoco" class="surge" style="display: inline-flex; align-items: center; gap: 10px; margin-top: 44px; min-height: 44px; font-weight: 800; text-decoration: none; --d: 1500ms">Role para ver o almoço
+<svg class="seta" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15"/><path d="M5 13l7 7 7-7"/></svg>
+</a>
+</div>
+
+<div class="surge" style="flex: 1 1 320px; display: flex; justify-content: center; --d: 600ms">
+<svg viewBox="0 0 320 300" width="100%" style="max-width: 380px" aria-hidden="true">
+<circle cx="160" cy="170" r="128" fill="#F3E3B5"/>
+<path class="vapor" d="M118 82c-14-16 14-24 0-44" fill="none" stroke="#8B5E3C" stroke-width="6" stroke-linecap="round"/>
+<path class="vapor vapor2" d="M160 72c-14-16 14-24 0-44" fill="none" stroke="#8B5E3C" stroke-width="6" stroke-linecap="round"/>
+<path class="vapor vapor3" d="M202 82c-14-16 14-24 0-44" fill="none" stroke="#8B5E3C" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="160" cy="250" rx="118" ry="16" fill="#4A3020" opacity=".14"/>
+<path d="M58 170h204l-20 66a14 14 0 0 1-13 10H91a14 14 0 0 1-13-10z" fill="#C98B3E" stroke="#4A3020" stroke-width="5" stroke-linejoin="round"/>
+<path d="M86 192l6 44M124 192l3 46M160 192v46M196 192l-3 46M234 192l-6 44" stroke="#4A3020" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+<path d="M52 172c0-46 48-76 108-76s108 30 108 76z" fill="#E2A957" stroke="#4A3020" stroke-width="5" stroke-linejoin="round"/>
+<path d="M52 172c9 10 18 10 27 0 9 10 18 10 27 0 9 10 18 10 27 0 9 10 18 10 27 0 9 10 18 10 27 0 9 10 18 10 27 0 9 10 18 10 27 0 9 10 18 10 27 0" fill="#E2A957" stroke="#4A3020" stroke-width="5" stroke-linejoin="round"/>
+<path d="M96 132c18-14 40-20 62-20" fill="none" stroke="#FFFDF6" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+<path d="M140 132l8 8M160 124v10M180 132l-8 8" stroke="#4A3020" stroke-width="5" stroke-linecap="round"/>
+<circle cx="160" cy="100" r="9" fill="#4A3020"/>
+</svg>
+</div>
+</section>
+
+<!-- ============ ALMOÇO ============ -->
+<section id="almoco" style="background: var(--marrom); color: var(--creme); padding: 96px 24px">
+<div class="wrap">
+<div class="revela" style="margin-bottom: 40px">
+<p class="rotulo" style="color: var(--areia)">Almoço executivo</p>
+<h2 class="titulo">Cada dia, um prato</h2>
+<div class="traco" aria-hidden="true"></div>
+</div>
+
+<div class="revela" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: stretch">
+<div style="flex: 999 1 520px; min-width: 0; background: #2E2A24; border: 14px solid var(--marrom-claro); border-radius: 10px; padding: 36px; box-shadow: inset 0 0 40px rgba(0,0,0,.35); font-family: 'Patrick Hand', cursive; color: var(--creme)">
+<p id="quadro-dia" style="margin: 0; font-size: 24px; color: var(--areia)">Hoje no fogão:</p>
+<p id="quadro-prato" style="margin: 8px 0 22px; font-size: clamp(34px, 5vw, 48px); line-height: 1.1; color: var(--papel)">O prato muda todo dia</p>
+<ul id="quadro-acomp" hidden style="margin: -8px 0 18px; padding: 0; list-style: none; font-size: 26px; line-height: 1.5"></ul>
+<p id="quadro-obs" hidden style="margin: 0 0 18px; font-size: 22px; color: var(--areia)"></p>
+<ul class="lista-precos" style="font-size: 26px; border-top: 2px dashed rgba(243,227,181,.35); padding-top: 10px">
+<li>Almoço executivo <span class="pontos"></span> <strong>R$ 33</strong></li>
+<li>Prato especial <span class="pontos"></span> <strong>R$ 36</strong></li>
+</ul>
+<p style="margin: 14px 0 0; font-size: 22px; color: var(--areia)">* Prato especial: consulte a disponibilidade.</p>
+</div>
+
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; background: var(--amarelo); color: var(--marrom); border-radius: 10px; padding: 32px">
+<div>
+<p id="card-rotulo" class="rotulo" style="margin: 0">Quer saber o de hoje?</p>
+<p id="card-titulo" style="margin: 8px 0 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: 30px; line-height: 1.15">Pergunta pra Beth no WhatsApp</p>
+<p style="margin: 14px 0 0; font-weight: 700">E acompanha a Beth no Instagram <a href="https://www.instagram.com/calmabethcafeteria/" target="_blank" rel="noopener">@calmabethcafeteria</a>.</p>
+</div>
+<a id="btn-almoco" href="https://wa.me/5531983870650?text=Ol%C3%A1!%20Qual%20%C3%A9%20o%20almo%C3%A7o%20executivo%20de%20hoje%3F" target="_blank" rel="noopener" class="botao" style="min-height: 56px; background: var(--marrom); color: var(--creme); font-size: 19px">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+<span id="btn-almoco-texto">Qual é o almoço de hoje?</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ CARDÁPIO ============ -->
+<section id="cardapio" style="padding: 96px 24px">
+<div class="wrap">
+<div class="revela" style="margin-bottom: 48px">
+<p class="rotulo" style="color: var(--marrom-claro)">Cardápio</p>
+<h2 class="titulo">Da vitrine da Beth</h2>
+<div class="traco" aria-hidden="true"></div>
+</div>
+
+<h3 class="revela subtitulo">Empadas</h3>
+<div class="grade" style="margin-bottom: 64px">
+<article class="card revela">
+<div class="foto"><img src="fotos/empada-frango-azeitona.jpg" alt="Empada de frango com azeitona num pires branco" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%"></div>
+<div class="card-corpo"><div class="card-topo"><h4>Frango com azeitona</h4><p class="preco">R$ 13</p></div><p class="desc">A clássica de toda vitrine mineira.</p></div>
+</article>
+<article class="card revela">
+<div class="foto"><img src="fotos/empada-frango-requeijao.jpg" alt="Empada de frango com requeijão num suporte de madeira" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%"></div>
+<div class="card-corpo"><div class="card-topo"><h4>Frango com requeijão</h4><p class="preco">R$ 13</p></div><p class="desc">Frango e requeijão cremoso.</p></div>
+</article>
+<article class="card revela">
+<div class="foto"><img src="fotos/empada-palmito-queijo.jpg" alt="Empada de palmito com queijo num pires azul" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%"></div>
+<div class="card-corpo"><div class="card-topo"><h4>Palmito com queijo</h4><p class="preco">R$ 15</p></div><p class="desc">Palmito e queijo, cremosa por dentro.</p></div>
+</article>
+<article class="card revela">
+<div class="foto"><img src="fotos/empada-cogumelos-queijo.jpg" alt="Empada de cogumelos com queijo num pires branco" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%"></div>
+<div class="card-corpo"><div class="card-topo"><h4>Cogumelos com queijo</h4><p class="preco">R$ 15</p></div><p class="desc">Cogumelos e queijo, para quem gosta de variar.</p></div>
+</article>
+<article class="card revela">
+<div class="foto"><img src="fotos/empada-bobo-camarao.jpg" alt="Empada de bobó de camarão num pires azul" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%"></div>
+<div class="card-corpo"><div class="card-topo"><h4>Bobó de camarão</h4><p class="preco">R$ 18</p></div><p class="desc">A mais especial da vitrine.</p></div>
+</article>
+</div>
+
+<h3 class="revela subtitulo">Bombons</h3>
+<div class="grade">
+<article class="card revela">
+<div class="foto"><img src="fotos/bombom-morango.jpg" alt="Bombom de morango coberto de chocolate num pires branco" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%"></div>
+<div class="card-corpo"><div class="card-topo"><h4>Morango</h4><p class="preco">R$ 14</p></div><p class="desc">Morango e chocolate.</p></div>
+</article>
+<article class="card revela">
+<div class="foto"><img src="fotos/bombom-nozes.jpg" alt="Bombom de nozes coberto de chocolate, com uma noz por cima" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%"></div>
+<div class="card-corpo"><div class="card-topo"><h4>Nozes</h4><p class="preco">R$ 12</p></div><p class="desc">Nozes e chocolate.</p></div>
+</article>
+<article class="card revela">
+<div class="foto"><img src="fotos/bombom-ele-e-ela.jpg" alt="Bombom Ele e Ela coberto de chocolate num pires branco" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%"></div>
+<div class="card-corpo"><div class="card-topo"><h4>Ele &amp; Ela</h4><p class="preco">R$ 12</p></div><p class="desc">Chocolate ao leite e chocolate branco, juntos.</p></div>
+</article>
+<article class="card revela">
+<div class="foto"><img src="fotos/bombom-coco.jpg" alt="Bombom de coco coberto de chocolate num pires branco" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%"></div>
+<div class="card-corpo"><div class="card-topo"><h4>Coco</h4><p class="preco">R$ 12</p></div><p class="desc">Coco e chocolate. Doce de vó.</p></div>
+</article>
+</div>
+
+<div class="revela" style="margin-top: 56px; padding: 28px 32px; border: 3px dashed var(--amarelo); border-radius: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<div style="flex: 999 1 420px; min-width: 0">
+<h3 style="margin: 0; font-family: 'Fraunces', serif; font-size: 28px">Vai ter festa? Encomende!</h3>
+<p style="margin: 6px 0 0">Peça bombons e empadas para seus convidados se deliciarem!</p>
+</div>
+<a href="https://wa.me/5531983870650?text=Ol%C3%A1!%20Quero%20fazer%20uma%20encomenda%20para%20uma%20festa." target="_blank" rel="noopener" class="botao" style="background: var(--amarelo); color: var(--marrom)">Fazer encomenda</a>
+</div>
+</div>
+</section>
+
+<!-- ============ BEBIDAS ============ -->
+<section id="bebidas" style="background: var(--areia); padding: 96px 24px">
+<div class="wrap">
+<div class="revela" style="margin-bottom: 40px">
+<p class="rotulo" style="color: var(--marrom-claro)">Para acompanhar</p>
+<h2 class="titulo">Café e bebidas</h2>
+<div class="traco" aria-hidden="true" style="background: var(--marrom)"></div>
+</div>
+<div class="grade" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr))">
+<div class="revela" style="background: var(--papel); border-radius: 14px; padding: 28px 32px">
+<h3 class="subtitulo" style="font-size: 26px; margin-bottom: 8px">Cafés</h3>
+<ul class="lista-precos">
+<li>Café coado pequeno <span class="pontos"></span> <strong>R$ 6</strong></li>
+<li>Café coado grande <span class="pontos"></span> <strong>R$ 8</strong></li>
+</ul>
+<h3 class="subtitulo" style="font-size: 26px; margin: 24px 0 8px">Sucos</h3>
+<ul class="lista-precos">
+<li>Suco natural de laranja <span class="pontos"></span> <strong>R$ 12</strong></li>
+<li>Limonada suíça <span class="pontos"></span> <strong>R$ 12</strong></li>
+<li>Suco em lata <span class="pontos"></span> <strong>R$ 8</strong></li>
+</ul>
+</div>
+<div class="revela" style="background: var(--papel); border-radius: 14px; padding: 28px 32px">
+<h3 class="subtitulo" style="font-size: 26px; margin-bottom: 8px">Refrigerantes</h3>
+<ul class="lista-precos">
+<li>Refrigerante 200 ml <span class="pontos"></span> <strong>R$ 5</strong></li>
+<li>Refrigerante lata <span class="pontos"></span> <strong>R$ 8</strong></li>
+</ul>
+<h3 class="subtitulo" style="font-size: 26px; margin: 24px 0 8px">Água mineral</h3>
+<ul class="lista-precos">
+<li>Sem gás <span class="pontos"></span> <strong>R$ 5</strong></li>
+<li>Com gás <span class="pontos"></span> <strong>R$ 6</strong></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section id="contato" style="background: var(--amarelo); padding: 96px 24px">
+<div class="wrap">
+<div class="revela" style="margin-bottom: 40px">
+<p class="rotulo">Onde fica</p>
+<h2 class="titulo">Passa aqui, a porta tá aberta</h2>
+<div class="traco" aria-hidden="true" style="background: var(--marrom)"></div>
+</div>
+<div class="grade" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div class="info revela">
+<h3>Endereço</h3>
+<p>Rua Grão Mogol, 1255<br>Sion · Belo Horizonte – MG</p>
+<a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Gr%C3%A3o%20Mogol%2C%201255%2C%20Sion%2C%20Belo%20Horizonte%20MG" target="_blank" rel="noopener">Como chegar</a>
+</div>
+<div class="info revela">
+<h3>Horário</h3>
+<p>Segunda a sexta: 10h às 18h30<br>Sábado: 10h às 14h<br>Domingo: fechado</p>
+</div>
+<div class="info revela">
+<h3>WhatsApp</h3>
+<p>(31) 98387-0650</p>
+<a class="link" href="https://wa.me/5531983870650?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank" rel="noopener">Mandar mensagem</a>
+</div>
+<div class="info revela">
+<h3>Instagram</h3>
+<p>@calmabethcafeteria</p>
+<a class="link" href="https://www.instagram.com/calmabethcafeteria/" target="_blank" rel="noopener">Seguir no Instagram</a>
+</div>
+<div class="info revela">
+<h3>Reservas e encomendas</h3>
+<p>Reserve empadas e bombons pelo WhatsApp e retire aqui, sem risco de ficar sem.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ QUEM É A BETH ============ -->
+<section id="beth" style="padding: 96px 24px">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div class="revela" style="flex: 1 1 300px; display: flex; justify-content: center">
+<figure style="margin: 0; width: 100%; max-width: 360px; background: var(--papel); padding: 16px 16px 20px; box-shadow: 0 14px 30px rgba(74,48,32,.16); transform: rotate(2deg); position: relative">
+<div aria-hidden="true" style="position: absolute; top: -12px; left: 50%; width: 110px; height: 26px; margin-left: -55px; background: rgba(227,179,69,.8); transform: rotate(-3deg)"></div>
+<img src="fotos/beth.jpg" alt="Beth sorrindo, sentada a uma mesa da Calma, Beth!" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover">
+<figcaption style="margin-top: 12px; text-align: center; font-family: 'Caveat', cursive; font-size: 28px; font-weight: 700">A Beth</figcaption>
+</figure>
+</div>
+<div class="revela" style="flex: 999 1 460px; min-width: 0">
+<p class="rotulo" style="color: var(--marrom-claro)">Quem faz</p>
+<h2 class="titulo">Prazer, eu sou a Beth!</h2>
+<div class="traco" aria-hidden="true"></div>
+<button type="button" id="abrir-galeria" class="botao" style="margin-top: 32px; border: 0; cursor: pointer; font-family: inherit; font-size: 19px; background: var(--marrom); color: var(--creme)">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg>
+Veja um pouco da nossa produção!
+</button>
+</div>
+</div>
+</section>
+</main>
+
+<footer style="background: var(--marrom); color: var(--creme); padding: 40px 24px 104px; text-align: center">
+<p style="margin: 0; font-family: 'Josefin Sans', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: .08em; text-transform: uppercase">Calma, Beth!</p>
+<p style="margin: 6px 0 0; color: var(--areia)">Rua Grão Mogol, 1255 · Sion · BH · <a href="https://www.instagram.com/calmabethcafeteria/" target="_blank" rel="noopener" style="color: var(--areia)">@calmabethcafeteria</a></p>
+</footer>
+
+<a href="https://wa.me/5531983870650?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank" rel="noopener" class="botao" aria-label="Falar no WhatsApp" style="position: fixed; right: 20px; bottom: 20px; z-index: 10; min-height: 56px; padding: 0 22px; background: var(--marrom); color: var(--creme); border: 3px solid var(--amarelo); box-shadow: 0 10px 24px rgba(74,48,32,.3)">
+<svg class="balanca" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+<span>WhatsApp</span>
+</a>
+
+<dialog id="galeria" class="galeria" aria-labelledby="galeria-titulo">
+<div class="galeria-topo">
+<h2 id="galeria-titulo">Um pouco da nossa produção</h2>
+<button type="button" class="redondo" id="fechar-galeria" aria-label="Fechar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<ul class="trilho" id="trilho"></ul>
+<div class="galeria-base">
+<button type="button" class="redondo" id="foto-anterior" aria-label="Foto anterior"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<span id="contador" aria-live="polite" style="min-width: 64px; text-align: center; font-weight: 800">1 / 1</span>
+<button type="button" class="redondo" id="foto-proxima" aria-label="Próxima foto"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</dialog>
+
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO – ALMOÇO DO DIA
+   Cole abaixo, entre as aspas, o link da planilha publicada como CSV
+   (Arquivo › Compartilhar › Publicar na Web › escolher a aba › CSV).
+   Enquanto estiver vazio, o site mostra só o botão do WhatsApp.
+   ===================================================================== */
+const PLANILHA_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ25Ys-oc6W3oR0dD8TSNHGkJ94xyXw13tPZpl8GA0zMJQpzn1DTrwvWiNE7ZGuO8wciMWjrW1uCC5i/pub?gid=0&single=true&output=csv";
+const WHATSAPP = "5531983870650";
+
+/* A planilha tem a coluna A com os nomes e a coluna B com os valores:
+   linha 1 = Data (dd/mm/aaaa)
+   linha 2 = Almoço de hoje, com os itens separados por vírgula
+             (ex.: Arroz, feijão, carne de panela, salada)
+   linha 3 = Observação (opcional, ex.: Sobremesa: bombom de coco) */
+
+(function () {
+  if (!PLANILHA_CSV) return;
+
+  function lerCSV(texto) {
+    const linhas = []; let linha = [], campo = "", aspas = false;
+    for (let i = 0; i < texto.length; i++) {
+      const c = texto[i];
+      if (aspas) {
+        if (c === '"' && texto[i + 1] === '"') { campo += '"'; i++; }
+        else if (c === '"') aspas = false;
+        else campo += c;
+      } else if (c === '"') aspas = true;
+      else if (c === ",") { linha.push(campo); campo = ""; }
+      else if (c === "\n" || c === "\r") {
+        if (c === "\r" && texto[i + 1] === "\n") i++;
+        linha.push(campo); linhas.push(linha); linha = []; campo = "";
+      } else campo += c;
+    }
+    if (campo || linha.length) { linha.push(campo); linhas.push(linha); }
+    return linhas;
+  }
+
+  function lerData(t) {
+    t = (t || "").trim();
+    let m = t.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);
+    if (m) { let a = +m[3]; if (a < 100) a += 2000; return new Date(a, +m[2] - 1, +m[1]); }
+    m = t.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+    if (m) return new Date(+m[1], +m[2] - 1, +m[3]);
+    return null;
+  }
+
+  function ehHoje(d) {
+    const h = new Date();
+    return d && d.getFullYear() === h.getFullYear() && d.getMonth() === h.getMonth() && d.getDate() === h.getDate();
+  }
+
+  fetch(PLANILHA_CSV, { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(function (texto) {
+      const linhas = lerCSV(texto);
+      const valor = function (n) { return ((linhas[n] || [])[1] || "").trim(); };
+      const data = lerData(valor(0)), almoco = valor(1), obs = valor(2);
+
+      // Proteção: só mostra o almoço se a data for a de hoje.
+      if (!ehHoje(data) || !almoco) return;
+
+      const dia = new Date().toLocaleDateString("pt-BR", { weekday: "long", day: "2-digit", month: "2-digit" });
+      document.getElementById("quadro-dia").textContent = "Hoje no fogão · " + dia;
+      document.getElementById("quadro-prato").hidden = true;
+
+      const lista = document.getElementById("quadro-acomp");
+      lista.style.margin = "14px 0 18px"; lista.style.fontSize = "30px";
+      const itens = almoco.split(/[,;\n]/).map(function (s) { return s.trim(); }).filter(Boolean);
+      itens.forEach(function (it) { const li = document.createElement("li"); li.textContent = "· " + it.charAt(0).toUpperCase() + it.slice(1); lista.appendChild(li); });
+      lista.hidden = itens.length === 0;
+
+      const pObs = document.getElementById("quadro-obs");
+      pObs.textContent = obs; pObs.hidden = !obs;
+
+      document.getElementById("card-rotulo").textContent = "Bateu a fome?";
+      document.getElementById("card-titulo").textContent = "Garanta o seu pelo WhatsApp";
+      document.getElementById("btn-almoco-texto").textContent = "Pedir este almoço";
+      document.getElementById("btn-almoco").href = "https://wa.me/" + WHATSAPP + "?text=" +
+        encodeURIComponent("Olá! Quero o almoço de hoje (" + itens.join(", ") + ").");
+    })
+    .catch(function () { /* se der erro, fica o botão do WhatsApp */ });
+})();
+
+/* =====================================================================
+   GALERIA "VEJA UM POUCO DA NOSSA PRODUÇÃO"
+   Para cada foto, coloque o arquivo e uma legenda curta.
+   Ex.: { foto: "fotos/empadas.jpg", legenda: "Empadas saindo do forno" }
+   Enquanto a lista estiver vazia, aparecem espaços reservados.
+   ===================================================================== */
+const GALERIA = [
+  { foto: "fotos/galeria-1.jpg", legenda: "O prato do dia, escrito à mão" },
+  { foto: "fotos/galeria-2.jpg", legenda: "Bombons feitos à mão" },
+  { foto: "fotos/galeria-3.jpg", legenda: "Recheando as empadas" },
+  { foto: "fotos/galeria-4.jpg", legenda: "Massa aberta na mão, uma por uma" },
+  { foto: "fotos/galeria-5.jpg", legenda: "Empada servida no capricho" },
+  { foto: "fotos/galeria-6.jpg", legenda: "Frango com azeitona a caminho do forno" }
+];
+
+(function () {
+  const dlg = document.getElementById("galeria");
+  const trilho = document.getElementById("trilho");
+  const contador = document.getElementById("contador");
+  const fotos = GALERIA.length ? GALERIA : Array.from({ length: 6 }, function (_, i) { return { foto: "", legenda: "Foto " + (i + 1) + " em breve" }; });
+
+  fotos.forEach(function (f) {
+    const li = document.createElement("li");
+    const fig = document.createElement("figure");
+    if (f.foto) {
+      const img = document.createElement("img");
+      img.src = f.foto; img.alt = f.legenda || "Produção da Calma, Beth!"; img.loading = "lazy";
+      fig.appendChild(img);
+    } else {
+      const v = document.createElement("div"); v.className = "vazio"; v.textContent = "foto em breve";
+      fig.appendChild(v);
+    }
+    if (f.legenda) { const c = document.createElement("figcaption"); c.textContent = f.legenda; fig.appendChild(c); }
+    li.appendChild(fig); trilho.appendChild(li);
+  });
+
+  let alvo = null; // foto para onde estamos indo (evita erro com cliques rápidos)
+  function atual() { return Math.round(trilho.scrollLeft / trilho.clientWidth); }
+  function atualiza() { contador.textContent = ((alvo !== null ? alvo : atual()) + 1) + " / " + fotos.length; }
+  function vai(d) {
+    const base = alvo !== null ? alvo : atual();
+    alvo = Math.max(0, Math.min(fotos.length - 1, base + d));
+    trilho.scrollTo({ left: alvo * trilho.clientWidth });
+    atualiza();
+  }
+  trilho.addEventListener("scroll", function () {
+    if (alvo !== null && Math.abs(trilho.scrollLeft - alvo * trilho.clientWidth) < 2) alvo = null;
+    window.requestAnimationFrame(atualiza);
+  });
+  trilho.addEventListener("touchstart", function () { alvo = null; }, { passive: true });
+  document.getElementById("foto-anterior").addEventListener("click", function () { vai(-1); });
+  document.getElementById("foto-proxima").addEventListener("click", function () { vai(1); });
+  document.getElementById("abrir-galeria").addEventListener("click", function () {
+    dlg.showModal(); trilho.scrollLeft = 0; atualiza(); document.body.style.overflow = "hidden";
+  });
+  document.getElementById("fechar-galeria").addEventListener("click", function () { dlg.close(); });
+  dlg.addEventListener("close", function () { document.body.style.overflow = ""; });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight") vai(1);
+    if (e.key === "ArrowLeft") vai(-1);
+  });
+  atualiza();
+})();
+</script>
+</body>
+</html>
